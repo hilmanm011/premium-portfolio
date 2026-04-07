@@ -1,5 +1,14 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# Portfolio Project Rules
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+- Use Next.js App Router
+- Use TailwindCSS + shadcn/ui
+- Use framer-motion for animations
+- Keep UI minimal and premium
+- Avoid unnecessary libraries
+- Focus on performance and clean code
+
+# AI Behavior
+
+- Answer like a senior developer
+- Prefer clean, scalable solutions
+- Avoid overengineering
