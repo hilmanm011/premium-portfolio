@@ -1,36 +1,83 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Premium Portfolio
+
+A sleek, modern developer portfolio built with Next.js 15 and designed for visual impact. Features glassmorphism UI, animated gradient orbs, shimmer text effects, smooth scroll-driven animations, and a fully responsive layout.
+
+## Tech Stack
+
+- **Framework** — Next.js 15 (App Router)
+- **Language** — TypeScript
+- **Styling** — TailwindCSS v4 + shadcn/ui
+- **Animations** — Framer Motion
+- **Icons** — Lucide React
+- **Font** — Inter + JetBrains Mono (via next/font)
+
+## Features
+
+- Glassmorphism cards with animated gradient border glow on hover
+- Animated gradient orbs + floating particles in hero background
+- Shimmer text effect on hero name
+- Smooth blur-in reveal animations across all sections
+- Active navbar link indicator with spring animation
+- Custom cursor effect
+- Loading screen with animated logo
+- Categorized skills grid with icons
+- Project cards with image hover zoom + overlay gradient
+- Responsive glass navbar with mobile menu
+- Minimal footer
+- Dark mode by default
+- Fully responsive (mobile-first)
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+├── app/
+│   ├── globals.css          # Theme variables + custom animations
+│   ├── layout.tsx           # Root layout with fonts & metadata
+│   └── page.tsx             # Main page composition
+├── components/
+│   ├── about-section.tsx    # About + skills grid
+│   ├── contact-section.tsx  # Contact glass card
+│   ├── custom-cursor.tsx    # Custom cursor effect
+│   ├── footer.tsx           # Minimal footer
+│   ├── glass-navbar.tsx     # Glassmorphism navbar with active indicator
+│   ├── hero-section.tsx     # Hero with gradient orbs + particles
+│   ├── loading-screen.tsx   # Animated loading screen
+│   ├── project-card.tsx     # Individual project card
+│   ├── project-section.tsx  # Projects grid with skeleton loading
+│   ├── section-divider.tsx  # Animated divider between sections
+│   ├── skeleton-loader.tsx  # Skeleton placeholder
+│   └── ui/                  # shadcn/ui components
+├── lib/
+│   ├── data.ts              # All portfolio data (personal info, projects)
+│   └── utils.ts             # Utility functions
+└── public/
+    └── profile-picture.png  # Avatar image
+```
 
-## Learn More
+## Customization
 
-To learn more about Next.js, take a look at the following resources:
+Edit `lib/data.ts` to update personal info, skills, projects, and social links. All content is centralized in one file for easy maintenance.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run build
+```
 
-## Deploy on Vercel
+Deploy to [Vercel](https://vercel.com), [Netlify](https://netlify.com), or any platform that supports Next.js.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
